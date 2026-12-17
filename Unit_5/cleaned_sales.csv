@@ -1,0 +1,16 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+101,2026-01-01,North,Electronics,Laptop,5.0,50000.0,250000.0
+102,2026-01-02,South,Clothing,Shirt,10.0,800.0,8000.0
+103,2026-01-03,East,Food,Rice,10.5,60.0,630.0
+104,2026-01-04,West,Electronics,Mobile,8.0,1000.0,8000.0
+105,2026-01-05,East,Clothing,Jeans,12.0,1200.0,14400.0
+106,2026-01-06,South,Food,Milk,15.0,50.0,750.0
+107,2026-01-07,East,Clothing,Tablet,6.0,20000.0,120000.0
+108,2026-01-08,West,Clothing,Shoes,9.0,1500.0,13500.0
+109,2026-01-09,North,Food,Wheat,20.0,45.0,900.0
+110,2026-01-10,South,Electronics,Laptop,4.0,50000.0,200000.0
+111,2026-01-11,East,Clothing,Shirt,11.0,800.0,8800.0
+112,2026-01-12,West,Food,Rice,14.0,60.0,840.0
+113,2026-01-13,North,Electronics,Mobile,7.0,25000.0,175000.0
+114,2026-01-14,East,Clothing,Jeans,13.0,1200.0,15600.0
+115,2026-01-15,East,Clothing,Milk,18.0,50.0,900.0
